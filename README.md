@@ -1,5 +1,5 @@
 ## Hi, I'm Fachry 👋
-I love building Software and Technology that shape our day to day lifes. Currently building AI Agents and Custom Agent Harness in Production. I also have an experience in Data Science and Analytics. In general I like to learn new things. I like it when I can connect diffent ideas and apply it oo many different fields it allows me to tackle challenges in many different perspective and come out with new solutions.
+I love building Software and Technology that shape our day to day lifes. Currently building AI Agents and Custom Agent Harness in Production. I also have an experience in Data Science and Analytics. In general I like to learn new things. I like it when I can connect diffent ideas and apply it to many different fields it allows me to tackle challenges in many different perspective and come out with new solutions.
 
 ### Language and Tools
 
